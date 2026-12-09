@@ -1,4 +1,4 @@
-FROM node:22-slim@sha256:43ac6c60b8f89723f746e8a92ce91abd5017e627ce1ddfe4238355d3a30b772c AS base
+FROM node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS base
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 # Amazon RDS certificates are not in Node's trust store; CI checks weekly that this copy is current.
